@@ -1,0 +1,10 @@
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+python-multipart==0.0.7
+opencv-python-headless==4.9.0.80
+pytesseract==0.3.10
+Pillow==10.2.0
+numpy==1.26.4
+tflite-runtime==2.14.0
+requests==2.31.0
+python-dotenv==1.0.1

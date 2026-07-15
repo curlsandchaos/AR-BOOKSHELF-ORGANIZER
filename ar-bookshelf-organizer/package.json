@@ -1,0 +1,20 @@
+{
+  "name": "ar-bookshelf-organizer",
+  "version": "1.0.0",
+  "description": "Augmented Reality Bookshelf Organizer - 1st Year Internship Project",
+  "private": true,
+  "workspaces": [
+    "frontend",
+    "backend"
+  ],
+  "scripts": {
+    "frontend": "cd frontend && npm start",
+    "backend": "cd backend && npm run dev",
+    "cv": "cd cv-service && python src/app.py",
+    "install:all": "npm install && cd frontend && npm install && cd ../backend && npm install && cd ../cv-service && pip install -r requirements.txt",
+    "dev": "concurrently \"npm run backend\" \"npm run cv\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.0"
+  }
+}
